@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 900
+  spritePixelsToUnits: 31.39
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -75,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -88,7 +88,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -101,7 +101,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -116,45 +116,45 @@ TextureImporter:
       name: iceisland3_0
       rect:
         serializedVersion: 2
-        x: 54
-        y: 391
-        width: 1952
-        height: 1120
-      alignment: 0
+        x: 0
+        y: 0
+        width: 68
+        height: 39
+      alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape:
-      - - {x: 189, y: -368}
-        - {x: 370, y: -363}
-        - {x: 479, y: -285}
-        - {x: 474, y: -149}
-        - {x: 587, y: -138}
-        - {x: 722, y: -102}
-        - {x: 827, y: -99}
-        - {x: 829, y: -66}
-        - {x: 893, y: -61}
-        - {x: 826, y: 20}
-        - {x: 736, y: 65}
-        - {x: 439, y: 438}
-        - {x: 109, y: 503}
-        - {x: -186, y: 502}
-        - {x: -485, y: 454}
-        - {x: -517, y: 272}
-        - {x: -626, y: 240}
-        - {x: -715, y: 138}
-        - {x: -725, y: -24}
-        - {x: -786, y: -125}
-        - {x: -823, y: -172}
-        - {x: -921, y: -204}
-        - {x: -918, y: -241}
-        - {x: -637, y: -243}
-        - {x: -677, y: -413}
-        - {x: -442, y: -466}
-        - {x: -323, y: -387}
-        - {x: -192, y: -489}
-        - {x: 161, y: -512}
+      - - {x: 6.5919, y: -12.835}
+        - {x: 12.9048, y: -12.6606}
+        - {x: 16.7064, y: -9.9402}
+        - {x: 16.5321, y: -5.1968}
+        - {x: 20.4732, y: -4.8131}
+        - {x: 25.1817, y: -3.5575}
+        - {x: 28.8439, y: -3.4529}
+        - {x: 28.9137, y: -2.3019}
+        - {x: 31.1458, y: -2.1275}
+        - {x: 28.809, y: 0.6976}
+        - {x: 25.67, y: 2.2671}
+        - {x: 15.3113, y: 15.2765}
+        - {x: 3.8017, y: 17.5435}
+        - {x: -6.4873, y: 17.5086}
+        - {x: -16.9157, y: 15.8345}
+        - {x: -18.0318, y: 9.4868}
+        - {x: -21.8335, y: 8.3707}
+        - {x: -24.9376, y: 4.8131}
+        - {x: -25.2864, y: -0.8371}
+        - {x: -27.4139, y: -4.3597}
+        - {x: -28.7044, y: -5.999}
+        - {x: -32.1224, y: -7.1151}
+        - {x: -32.0178, y: -8.4055}
+        - {x: -22.2171, y: -8.4753}
+        - {x: -23.6122, y: -14.4045}
+        - {x: -15.416, y: -16.253}
+        - {x: -11.2655, y: -13.4977}
+        - {x: -6.6965, y: -17.0552}
+        - {x: 5.6153, y: -17.8574}
       tessellationDetail: 0.112
       bones: []
       spriteID: 9efbf34bd8a3f0410800000000000000

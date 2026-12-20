@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 850
+  spritePixelsToUnits: 31.9463
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -75,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -88,7 +88,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -101,7 +101,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -116,30 +116,30 @@ TextureImporter:
       name: mistyisland4_0
       rect:
         serializedVersion: 2
-        x: 181
-        y: 543
-        width: 1302
-        height: 1016
-      alignment: 0
+        x: 0
+        y: 0
+        width: 49
+        height: 38
+      alignment: 9
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape:
-      - - {x: 337, y: -324}
-        - {x: 372, y: -164}
-        - {x: 559, y: -64}
-        - {x: 551, y: 214}
-        - {x: 299, y: 389}
-        - {x: 82, y: 424}
-        - {x: -145, y: 426}
-        - {x: -455, y: 231}
-        - {x: -468, y: 41}
-        - {x: -572, y: -109}
-        - {x: -555, y: -224}
-        - {x: -351, y: -320}
-        - {x: -144, y: -382}
-        - {x: 112, y: -423}
+      - - {x: 12.6657, y: -12.1772}
+        - {x: 13.9812, y: -6.1637}
+        - {x: 21.0094, y: -2.4054}
+        - {x: 20.7087, y: 8.0429}
+        - {x: 11.2376, y: 14.6201}
+        - {x: 3.0819, y: 15.9355}
+        - {x: -5.4497, y: 16.0107}
+        - {x: -17.1006, y: 8.6819}
+        - {x: -17.5892, y: 1.5409}
+        - {x: -21.4979, y: -4.0966}
+        - {x: -20.859, y: -8.4188}
+        - {x: -13.1919, y: -12.0268}
+        - {x: -5.4121, y: -14.357}
+        - {x: 4.2094, y: -15.898}
       tessellationDetail: 0
       bones: []
       spriteID: cf5c63e57bda72ab0800000000000000
